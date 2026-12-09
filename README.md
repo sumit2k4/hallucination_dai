@@ -1,9 +1,6 @@
 # Context-aware retrieval-grounded fusion with conformal risk control for sentence-level hallucination detection
 
-Code, fold assignments, per-sentence scores and result tables for the paper
-
-> A. F. J. Alshammari and S. Gupta, "Context-Aware Retrieval-Grounded Fusion with Conformal Risk Control
-> for Sentence-Level Hallucination Detection in Large Language Models", *Discover Artificial Intelligence*.
+Code, fold assignments, per-sentence scores and result tables.
 
 The detector resolves the subject of anaphoric claims, computes 28 signals per sentence
 (sampling consistency, retrieval-grounded entailment, atomic-fact verification, entity
