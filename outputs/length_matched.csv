@@ -1,0 +1,25 @@
+task,Method,matched_n,AUROC,AUROC sd,AUC-PR,AUC-PR sd
+qa,Response length only (artefact check),206,0.5,0.0,0.5,0.0
+qa,NLI vs knowledge (SelfCheck-NLI form),206,0.6782,0.025,0.731,0.0259
+qa,Retrieval-NLI (RAGAS-style),206,0.7519,0.0268,0.7804,0.0267
+qa,"Retrieval-NLI, soft aggregation (S2)",206,0.7696,0.0264,0.7999,0.0269
+qa,Atomic-Fact (FActScore-style),206,0.837,0.02,0.8574,0.0213
+qa,LLM-Judge grounded (Qwen2.5-3B),206,0.8812,0.0196,0.9086,0.0156
+qa,"LLM-Judge grounded, task rubric (Qwen2.5-3B)",206,0.8343,0.0182,0.7788,0.0217
+qa,MiniCheck grounded,206,0.8691,0.0184,0.906,0.0141
+qa,"Hybrid v3, zero-shot (fitted on WikiBio)",206,0.8791,0.0191,0.8846,0.0214
+qa,"Hybrid v3, in-domain CV",206,0.9219,0.0085,0.9363,0.0072
+qa,"Hybrid v3 extended, in-domain CV",206,0.951,0.0065,0.9612,0.0054
+qa,"Hybrid v3, re-fitted on the matched subset (CV)",206,0.9076,0.0128,0.9112,0.0167
+dialogue,Response length only (artefact check),1406,0.5,0.0,0.5,0.0
+dialogue,NLI vs knowledge (SelfCheck-NLI form),1406,0.7572,0.0054,0.7447,0.0064
+dialogue,Retrieval-NLI (RAGAS-style),1406,0.7478,0.0052,0.7632,0.0057
+dialogue,"Retrieval-NLI, soft aggregation (S2)",1406,0.752,0.0052,0.7607,0.0062
+dialogue,Atomic-Fact (FActScore-style),1406,0.7382,0.0059,0.7254,0.008
+dialogue,LLM-Judge grounded (Qwen2.5-3B),1406,0.6841,0.0048,0.6197,0.0038
+dialogue,"LLM-Judge grounded, task rubric (Qwen2.5-3B)",1406,0.7684,0.0045,0.7321,0.0051
+dialogue,MiniCheck grounded,1406,0.6619,0.0058,0.6378,0.007
+dialogue,"Hybrid v3, zero-shot (fitted on WikiBio)",1406,0.7489,0.0061,0.7357,0.0069
+dialogue,"Hybrid v3, in-domain CV",1406,0.7872,0.0051,0.7816,0.0056
+dialogue,"Hybrid v3 extended, in-domain CV",1406,0.7898,0.005,0.7829,0.0055
+dialogue,"Hybrid v3, re-fitted on the matched subset (CV)",1406,0.7911,0.0062,0.7855,0.0056

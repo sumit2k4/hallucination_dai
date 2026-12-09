@@ -1,0 +1,21 @@
+{
+  "passages": 238,
+  "sentences": 1908,
+  "sentences_per_passage": 8.016806722689076,
+  "response_tokens_mean": 184.7731092436975,
+  "resample_tokens_mean": 193.38886554621848,
+  "wiki_tokens_mean": 324.78991596638656,
+  "wiki_chunks_mean": 12.504201680672269,
+  "timed_passages": 30,
+  "timed_sentences": 250,
+  "sec_per_passage_index_build": 0.035367120000167535,
+  "sec_per_sentence_retrieval_nli": 0.09361860439999874,
+  "sec_per_sentence_atomic_entity": 0.13317491879998852,
+  "sec_per_pair_consistency_nli": 0.038715326060000006,
+  "gpu": "NVIDIA GeForce RTX 2070 Super",
+  "sec_per_pair_minicheck": 0.03725312709677226,
+  "sec_per_prompt_judge": 0.07603041916666674,
+  "judge_prompt_tokens_mean": 305.67083333333335,
+  "generation_tokens_per_sec": 12.277757246639732,
+  "generation_reference_model": "Qwen/Qwen2.5-3B-Instruct"
+}

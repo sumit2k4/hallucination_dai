@@ -1,0 +1,6 @@
+Evidence regime,Retrieval-NLI AUC-PR,Atomic-Fact AUC-PR,Hybrid AUC-PR,Hybrid AUC-PR sd,Hybrid AUROC,Hybrid AUROC sd,Own-biography chunk share
+Gold biography of the subject (default),0.8596,0.8936,0.9541,0.0015,0.896,0.002,1.0
+Pooled index over all 238 biographies (noisy),0.8451,0.881,0.9534,0.0012,0.8949,0.0017,0.8022
+"Own biography, 50% of text removed (incomplete)",0.8216,0.8526,0.9452,0.0008,0.8754,0.0015,
+"Pooled index, 50% of every biography removed (noisy + incomplete)",0.8153,0.8304,0.9419,0.0004,0.8712,0.0009,0.5962
+Pooled index without claim decontextualisation (C1 off),0.8102,0.8531,0.9488,0.0011,0.8853,0.0016,0.5199

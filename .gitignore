@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cache/pp_*/
+cache/stage_*.parquet
+cache/*.log
+hf_cache/
+.venv/
+venv*/

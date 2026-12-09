@@ -1,0 +1,11 @@
+Method,AUC-PR (NonFact),AUC-PR (Factual),AUROC,Random (NonFact),AUC-PR (NonFact) CI,Length-stratified AUROC
+Hybrid v3 extended (in-domain CV),0.9786,0.9667,0.9749,0.5,"[97.27, 98.39]",0.9472
+Hybrid v3 (in-domain CV),0.9708,0.9464,0.9638,0.5,"[96.37, 97.72]",0.9246
+Response length only (artefact check),0.9631,0.9664,0.9752,0.5,"[94.86, 97.69]",0.5794
+MiniCheck grounded [Tang 2024],0.843,0.6947,0.8025,0.5,"[82.68, 85.97]",0.8843
+LLM-Judge grounded (Qwen2.5-3B),0.8131,0.6619,0.7837,0.5,"[79.38, 83.26]",0.8683
+"Hybrid v3 zero-shot (grounding signals, fusion fitted on WikiBio)",0.8073,0.7225,0.7895,0.5,"[78.53, 82.81]",0.8782
+Atomic-Fact (FActScore-style),0.7673,0.661,0.7362,0.5,"[74.38, 78.91]",0.8169
+"Retrieval-NLI soft (ours, S2)",0.7061,0.5243,0.6224,0.5,"[68.45, 72.97]",0.7271
+Retrieval-NLI (RAGAS-style),0.6815,0.5341,0.6213,0.5,"[65.67, 70.58]",0.6963
+NLI vs knowledge (SelfCheck-NLI form),0.5974,0.4635,0.5197,0.5,"[57.11, 62.34]",0.6804

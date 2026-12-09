@@ -1,0 +1,9 @@
+dataset,Method,AUC-PR (NonFact),AUC-PR lo,AUC-PR hi,AUC-PR (Factual),AUROC,AUROC lo,AUROC hi,Pearson,Spearman,d vs SelfCheck-NLI,p vs SelfCheck-NLI,d rubric - fixed,d lo,d hi,p rubric vs fixed,Length-stratified AUROC
+WikiBio-GPT3,"LLM-Judge grounded, fixed prompt",0.8768,0.8521,0.901,0.6943,0.8004,0.7727,0.8276,0.743,0.795,-0.0483,0.0,,,,,
+WikiBio-GPT3,"LLM-Judge grounded, task rubric",0.8559,0.8315,0.8811,0.6499,0.7678,0.7394,0.7947,0.6382,0.7625,-0.0691,0.0,-0.0208,-0.0311,-0.0116,0.0,
+WikiBio-GPT3,"SelfCheck-Prompt, fixed prompt",0.9084,0.887,0.9286,0.6782,0.8242,0.7961,0.8499,0.7627,0.7265,-0.0167,0.0,,,,,
+WikiBio-GPT3,"SelfCheck-Prompt, task rubric",0.9154,0.8944,0.9345,0.6807,0.8325,0.8054,0.8573,0.6433,0.6805,-0.0096,0.1,0.0071,-0.0022,0.0166,0.132,
+HaluEval-qa,"LLM-Judge grounded, fixed prompt",0.8131,0.7938,0.8326,0.6619,0.7837,0.7616,0.8044,,,,,,,,,0.8683
+HaluEval-qa,"LLM-Judge grounded, task rubric",0.7443,0.7236,0.7661,0.7809,0.7944,0.7749,0.8138,,,,,-0.0687,-0.0934,-0.0449,0.0,0.811
+HaluEval-dialogue,"LLM-Judge grounded, fixed prompt",0.6039,0.59,0.6186,0.6605,0.6634,0.6447,0.6829,,,,,,,,,0.6748
+HaluEval-dialogue,"LLM-Judge grounded, task rubric",0.7296,0.7108,0.7492,0.7414,0.7689,0.7512,0.7872,,,,,0.1257,0.106,0.1443,0.0,0.7762

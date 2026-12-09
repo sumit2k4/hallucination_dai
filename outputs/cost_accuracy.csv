@@ -1,0 +1,12 @@
+Configuration,K,AUC-PR (NonFact),AUC-PR sd,AUROC,Generated tokens per passage,Resample generation (s),Evidence indexing (s),Verification (s),Judge LLM calls per passage,Total (s),Note
+SelfCheck-NLI,1,0.8805,0.0,0.7615,193.3889,15.7512,0.0,0.3104,0.0,16.0615,
+SelfCheck-NLI,5,0.9171,0.0,0.8252,966.9443,78.7558,0.0,1.5519,0.0,80.3076,
+SelfCheck-NLI,20,0.925,0.0,0.8369,3867.7773,315.0231,0.0,6.2075,0.0,321.2306,
+"Hybrid, no resamples (S2-S5 without consistency)",0,0.9325,0.0012,0.8555,0.0,0.0,0.0354,1.8182,0.0,1.8535,
+"Hybrid, pruned to S1+S2",5,0.9387,0.0013,0.8663,966.9443,78.7558,0.0354,2.3024,0.0,81.0935,
+Hybrid v3 (full),1,0.9465,0.0009,0.8791,193.3889,15.7512,0.0354,2.1285,0.0,17.9151,
+Hybrid v3 (full),5,0.9524,0.0007,0.8912,966.9443,78.7558,0.0354,3.37,0.0,82.1612,
+Hybrid v3 (full),20,0.9541,0.0015,0.896,3867.7773,315.0231,0.0354,8.0256,0.0,323.0841,
+SelfCheck-Prompt (Qwen2.5-3B judge),10,0.9084,0.0,0.8242,1933.8887,157.5116,0.0,6.0952,80.1681,163.6068,
+"SelfCheck-Prompt, task rubric (Qwen2.5-3B judge)",10,0.9154,0.0,0.8325,1933.8887,157.5116,0.0,6.0952,80.1681,163.6068,
+Hybrid v3 extended (+ judge and MiniCheck scores),20,0.9576,0.0,0.9038,3867.7773,315.0231,0.0354,18.0155,88.1849,333.074,

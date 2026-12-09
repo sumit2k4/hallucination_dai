@@ -1,0 +1,4 @@
+Evidence regime,Retrieval-NLI AUC-PR,Atomic-Fact AUC-PR,Hybrid AUC-PR,Hybrid AUC-PR sd,Hybrid AUROC
+External Wikipedia (default),0.8596,0.8936,0.9541,0.0015,0.896
+Self-samples only (zero-resource),0.8454,0.8902,0.9376,0.0011,0.8675
+Wikipedia + self-samples,0.8484,0.8987,0.9402,0.0012,0.8714
