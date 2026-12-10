@@ -3,7 +3,7 @@ Atomic-fact verification (S3) + structured entity signal (S4).  Details:
 
   * The sentence is decontextualised before decomposition and every atom that
     starts with a pronoun is resolved to the passage subject (component C1).
-  * Besides the mean unsupportedness (v2), the *worst* atom is reported
+  * Besides the mean unsupportedness, the *worst* atom is reported
     (atomic_max_unsup: one fabricated detail is enough to make a sentence
     non-factual) together with the number of atoms (atomic_n).
   * Entity signal additionally exposes the number of salient entities.

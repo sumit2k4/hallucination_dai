@@ -1,5 +1,5 @@
 """
-Sampling-consistency signals (S1).  Compared with the earlier six-signal detector:
+Sampling-consistency signals (S1).  Details:
 
   * The full K = 20 resamples shipped with WikiBio-GPT3 are scored, and the
     per-sample contradiction matrix is kept (stored as a list column), so the

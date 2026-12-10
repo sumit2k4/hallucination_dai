@@ -80,10 +80,6 @@ def component_ablation(df, df_nodc):
     rows.append(score_cfg(df, F, model="logreg", label="- C5 stacking (logistic only)"))
     rows.append(score_cfg(df, F, model="gbm",    label="- C5 stacking (GBM only)"))
     rows.append(score_cfg(df, F, calibrate=False, label="- isotonic calibration"))
-    rows.append(score_cfg(df, config.FEATURE_COLUMNS_V2, model="logreg", label="v2 architecture (6 features, logreg)"))
-    if df_nodc is not None:
-        rows.append(score_cfg(df_nodc, config.FEATURE_COLUMNS_V2, model="logreg",
-                              label="v2 architecture, no decontextualisation"))
     if "llm_judge_grounded" in df.columns:
         rows.append(score_cfg(df, config.FEATURE_COLUMNS_EXT, label="Full v3 + LLM/MiniCheck features"))
     return pd.DataFrame(rows)

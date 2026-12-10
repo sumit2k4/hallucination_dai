@@ -2,6 +2,5 @@ Method,AUC-PR (NonFact),AUC-PR (Factual),AUROC,Random (NonFact)
 SelfCheck-NLI [Manakul 2023],0.8978,0.8311,0.8698,0.5959
 SelfCheck-Prompt (Qwen2.5-3B) [Manakul 2023],0.8713,0.821,0.858,0.5959
 MiniCheck grounded [Tang 2024],0.7876,0.7868,0.7902,0.5959
-Hybrid v2 features [prior work],0.9167,0.8671,0.8904,0.5959
 Hybrid v3 (ours),0.9497,0.9189,0.9359,0.5959
 Hybrid v3 extended (ours),0.9535,0.925,0.9402,0.5959

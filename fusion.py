@@ -1,7 +1,7 @@
 """
 Learned, calibrated multi-signal fusion.
 
-  * Estimators: L2 logistic regression (v2), LightGBM, and a *stacked* soft
+  * Estimators: L2 logistic regression, LightGBM, and a *stacked* soft
     vote of the two (component C5).  Every estimator is isotonically
     calibrated inside the training folds.
   * Out-of-fold scoring under GroupKFold grouped by passage (no leakage),

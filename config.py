@@ -21,7 +21,7 @@ CACHE_DIR = os.path.join(ROOT, "cache")
 OUT_DIR   = os.path.join(ROOT, "outputs")
 os.makedirs(CACHE_DIR, exist_ok=True)
 os.makedirs(OUT_DIR,   exist_ok=True)
-# HF cache shared with v2 (models already downloaded there)
+# Hugging Face model cache
 os.environ.setdefault("HF_HOME", os.path.join(os.path.dirname(ROOT), "hf_cache"))
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -86,9 +86,9 @@ CONFORMAL_ALPHAS = [0.05, 0.10, 0.15, 0.20]
 CHECKPOINT_PREFIX = ""
 
 # ---- feature groups --------------------------------------------------------- #
-F_CONSISTENCY_V2 = ["selfcheck_nli", "selfcheck_ngram"]
+F_CONSISTENCY_MEAN = ["selfcheck_nli", "selfcheck_ngram"]
 F_CONSISTENCY_MOMENTS = ["nli_std", "nli_max", "nli_min", "nli_frac", "nli_entropy"]
-F_RETRIEVAL_V2   = ["retrieval_contradiction", "retrieval_entailment"]
+F_RETRIEVAL_MAX   = ["retrieval_contradiction", "retrieval_entailment"]
 F_RETRIEVAL_SOFT = ["ret_ent_mean", "ret_ent_soft", "ret_con_soft", "ret_sim_max",
                     "ret_sim_mean", "ret_neutral_max"]
 F_ATOMIC         = ["atomic_unsupported", "atomic_max_unsup", "atomic_n"]
@@ -99,15 +99,14 @@ F_LLM            = ["selfcheck_prompt", "llm_judge_grounded"]
 F_MINICHECK      = ["minicheck_grounded", "minicheck_consistency"]
 
 GROUPS = {
-    "S1 Consistency":      F_CONSISTENCY_V2 + F_CONSISTENCY_MOMENTS,
-    "S2 Retrieval-NLI":    F_RETRIEVAL_V2 + F_RETRIEVAL_SOFT,
+    "S1 Consistency":      F_CONSISTENCY_MEAN + F_CONSISTENCY_MOMENTS,
+    "S2 Retrieval-NLI":    F_RETRIEVAL_MAX + F_RETRIEVAL_SOFT,
     "S3 Atomic-fact":      F_ATOMIC,
     "S4 Entity":           F_ENTITY,
     "S5 Discourse":        F_DISCOURSE,
 }
 FEATURE_COLUMNS = sum(GROUPS.values(), [])                 # main v3 hybrid (encoder-only)
 FEATURE_COLUMNS_EXT = FEATURE_COLUMNS + F_LLM + F_MINICHECK  # extended hybrid
-FEATURE_COLUMNS_V2  = F_CONSISTENCY_V2 + F_RETRIEVAL_V2 + ["atomic_unsupported", "kg_entity_mismatch"]
 
 # Transfer tasks have one answer per row: no resamples, no discourse context.
 # Length- and count-type features (sent_len, n_entities, atomic_n) and raw retrieval

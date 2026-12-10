@@ -5,7 +5,7 @@ Cross-dataset generalisation on HaluEval (QA and knowledge-grounded dialogue).
     python run_transfer.py --task dialogue
 
 Two protocols are reported:
-  (i)  in-domain grouped CV on the target task (fusion re-fitted, as in the earlier detector);
+  (i)  in-domain grouped CV on the target task (fusion re-fitted);
   (ii) ZERO-SHOT transfer: the fusion model is fitted on WikiBio-GPT3 only and
        applied unchanged to the target task (shared feature subset).
 """

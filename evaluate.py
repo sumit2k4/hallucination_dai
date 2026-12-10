@@ -44,8 +44,7 @@ def main():
     y = df["label"].to_numpy()
     fold_table(df).to_csv(os.path.join(config.OUT_DIR, "folds.csv"), index=False)
 
-    hybrids = {"hybrid_v2feat": (config.FEATURE_COLUMNS_V2, "logreg"),
-               "hybrid_score": (config.FEATURE_COLUMNS, config.FUSION_MODEL)}
+    hybrids = {"hybrid_score": (config.FEATURE_COLUMNS, config.FUSION_MODEL)}
     if "llm_judge_grounded" in df.columns:
         hybrids["hybrid_ext"] = (config.FEATURE_COLUMNS_EXT, config.FUSION_MODEL)
     seed_rows = []
@@ -61,7 +60,7 @@ def main():
             "SelfCheck-Prompt (Qwen2.5-3B)": "selfcheck_prompt", "Retrieval-NLI": "retrieval_contradiction",
             "Retrieval-NLI, soft aggregation": "ret_con_soft", "Atomic-Fact": "atomic_unsupported",
             "LLM-Judge grounded (Qwen2.5-3B)": "llm_judge_grounded", "MiniCheck grounded": "minicheck_grounded",
-            "MiniCheck consistency": "minicheck_consistency", "Hybrid, previous architecture": "hybrid_v2feat",
+            "MiniCheck consistency": "minicheck_consistency",
             "Hybrid v3": "hybrid_score", "Hybrid v3, extended": "hybrid_ext"}
     cols = {k: v for k, v in cols.items() if v in df.columns}
     res = evaluate_all(df, cols)

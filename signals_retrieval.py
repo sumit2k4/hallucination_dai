@@ -1,18 +1,18 @@
 """
-Retrieval-grounded verification (S2).  Compared with the earlier six-signal detector:
+Retrieval-grounded verification (S2).  Details:
 
   * Queries and hypotheses are decontextualised (context.py, component C1).
-  * Soft evidence aggregation (component C2).  v2 kept only the *max*
-    entailment / contradiction over the top-k chunks, which is brittle when the
-    top chunk is off-topic.  v3 additionally reports
+  * Soft evidence aggregation (component C2).  Taking only the *max*
+    entailment / contradiction over the top-k chunks is brittle when the
+    top chunk is off-topic.  The module additionally reports
         ret_ent_mean     mean entailment over the top-k chunks
         ret_ent_soft     similarity-softmax-weighted entailment (soft attention)
         ret_con_soft     similarity-softmax-weighted contradiction
         ret_neutral_max  max "neutral" probability (unsupported but not refuted)
         ret_sim_max / ret_sim_mean   retrieval confidence (cosine similarity),
     so the fusion model can discount NLI verdicts made on weakly relevant
-    evidence.  The v2 columns (retrieval_contradiction, retrieval_entailment)
-    are kept unchanged for backward comparison.
+    evidence.  The hard-maximum columns (retrieval_contradiction,
+    retrieval_entailment) are kept as the RAGAS-style single signal.
 """
 from __future__ import annotations
 import numpy as np

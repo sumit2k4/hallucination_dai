@@ -7,6 +7,4 @@ Configuration,Features,AUC-PR (NonFact),AUC-PR (NonFact) sd,AUC-PR (Factual),AUC
 - C5 stacking (logistic only),28,0.9525,0.0013,0.7902,0.0025,0.8911,0.0016
 - C5 stacking (GBM only),28,0.9463,0.0017,0.7922,0.0055,0.8871,0.0027
 - isotonic calibration,28,0.9561,0.001,0.8033,0.0042,0.8975,0.0021
-"v2 architecture (6 features, logreg)",6,0.9379,0.0011,0.7417,0.0025,0.8627,0.0014
-"v2 architecture, no decontextualisation",6,0.9361,0.0016,0.7411,0.0013,0.8608,0.0021
 Full v3 + LLM/MiniCheck features,32,0.9573,0.0011,0.8126,0.0046,0.9034,0.0017
